@@ -1,0 +1,17 @@
+{
+  "name": "vslist",
+  "version": "1.0.0",
+  "description": "VSList - Discord Tier Testing Bot by ZirVN",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@payos/node": "^2.0.5",
+    "canvas": "^3.2.3",
+    "discord.js": "^14.27.0",
+    "dotenv": "^16.6.1",
+    "qrcode": "^1.5.4",
+    "sqlite3": "^5.1.7"
+  }
+}
